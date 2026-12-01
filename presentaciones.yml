@@ -130,3 +130,19 @@ Rutas_regulatorias_fase2_ronda1:
   categoria: Festina Lente / Novo Nordisk
   descripcion: Reunión presencial del panel clínico (fase 2) sobre rutas de autorización de medicamentos en Colombia, con agonistas GLP-1 como casos trazadores. Resultado agregado de los 45 ítems, una diapositiva por ítem. Material confidencial del panel.
   secciones: [{titulo: "Inicio", desde: 1}, {titulo: "Ítems priorizados", desde: 4}, {titulo: "A. Matriz de traducción", desde: 5}, {titulo: "B. Proposiciones de la fase 1", desde: 30}, {titulo: "C. Viñetas clínicas", desde: 37}, {titulo: "Cierre", desde: 56}]
+
+Junta_consultiva_GLP1_oral_Medical_2026-12-04:
+  titulo: "Junta consultiva sobre un GLP-1 oral: mesa Medical"
+  autor: Carlos Builes; evidencia, Alex Ramírez-Rincón
+  fecha: 2026-12-04
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026
+  descripcion: Junta consultiva técnica y no promocional de la Asociación Colombiana de Endocrinología, Diabetes y Metabolismo sobre la persona adulta con sobrepeso y comorbilidades. Apertura, evidencia de los estudios pivotales, conducción de la sesión y encuesta. Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador.
+  secciones: [{titulo: "Inicio", desde: 1}, {titulo: "Apertura", desde: 2}, {titulo: "A. Evidencia", desde: 5}, {titulo: "B. Reglas y agenda", desde: 32}, {titulo: "Bloque 1: el recorrido", desde: 36}, {titulo: "Bloque 2: la decisión de intervenir", desde: 40}, {titulo: "Roles profesionales", desde: 43}, {titulo: "Bloques 3 y 4", desde: 49}, {titulo: "Bloques 5 y 6, votaciones", desde: 51}, {titulo: "Bloque puente", desde: 59}, {titulo: "Cierre y encuesta", desde: 61}]
+
+Junta_consultiva_GLP1_oral_Acceso_2026-12-04:
+  titulo: "Junta consultiva sobre un GLP-1 oral: mesa Acceso"
+  autor: Carlos Builes; evidencia, Alex Ramírez-Rincón
+  fecha: 2026-12-04
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026
+  descripcion: Junta consultiva técnica y no promocional de la Asociación Colombiana de Endocrinología, Diabetes y Metabolismo, mesa de decisores. Apertura, evidencia en diabetes tipo 2, conducción de la sesión y encuesta. Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador.
+  secciones: [{titulo: "Inicio", desde: 1}, {titulo: "Apertura", desde: 2}, {titulo: "A. Evidencia", desde: 5}, {titulo: "B. Reglas", desde: 16}, {titulo: "Bloque puente", desde: 19}, {titulo: "Mesa Acceso", desde: 21}, {titulo: "Cierre y encuesta", desde: 32}]
