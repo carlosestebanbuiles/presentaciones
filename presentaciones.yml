@@ -96,6 +96,7 @@ Obesidad_tratamiento_medico_ENDOTOUR_2026:
 #   autor: Carlos Builes
 #   categoria: Académicas            # o "Industria farmacéutica / Nombre del laboratorio"
 #   fecha: 2026-11-12
+#   orden: 1                         # opcional: orden entre las de una misma fecha (1 primero)
 #   descripcion:
 #   enlaces:
 #     - texto: Guía ATA 2014
@@ -132,17 +133,139 @@ Rutas_regulatorias_fase2_ronda1:
   secciones: [{titulo: "Inicio", desde: 1}, {titulo: "Ítems priorizados", desde: 4}, {titulo: "A. Matriz de traducción", desde: 5}, {titulo: "B. Proposiciones de la fase 1", desde: 30}, {titulo: "C. Viñetas clínicas", desde: 37}, {titulo: "Cierre", desde: 56}]
 
 Junta_consultiva_GLP1_oral_Medical_2026-12-04:
-  titulo: "Junta consultiva sobre un GLP-1 oral: mesa Medical"
+  titulo: "Paquete completo de la mesa Medical"
   autor: Carlos Builes; evidencia, Alex Ramírez-Rincón
   fecha: 2026-12-04
-  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Paquetes completos
   descripcion: Junta consultiva técnica y no promocional de la Asociación Colombiana de Endocrinología, Diabetes y Metabolismo sobre la persona adulta con sobrepeso y comorbilidades. Apertura, evidencia de los estudios pivotales, conducción de la sesión y encuesta. Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador.
   secciones: [{titulo: "Inicio", desde: 1}, {titulo: "Apertura", desde: 2}, {titulo: "A. Evidencia", desde: 5}, {titulo: "B. Reglas y agenda", desde: 32}, {titulo: "Bloque 1: el recorrido", desde: 36}, {titulo: "Bloque 2: la decisión de intervenir", desde: 40}, {titulo: "Roles profesionales", desde: 43}, {titulo: "Bloques 3 y 4", desde: 49}, {titulo: "Bloques 5 y 6, votaciones", desde: 51}, {titulo: "Bloque puente", desde: 59}, {titulo: "Cierre y encuesta", desde: 61}]
 
 Junta_consultiva_GLP1_oral_Acceso_2026-12-04:
-  titulo: "Junta consultiva sobre un GLP-1 oral: mesa Acceso"
+  titulo: "Paquete completo de la mesa Acceso"
   autor: Carlos Builes; evidencia, Alex Ramírez-Rincón
   fecha: 2026-12-04
-  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Paquetes completos
   descripcion: Junta consultiva técnica y no promocional de la Asociación Colombiana de Endocrinología, Diabetes y Metabolismo, mesa de decisores. Apertura, evidencia en diabetes tipo 2, conducción de la sesión y encuesta. Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador.
   secciones: [{titulo: "Inicio", desde: 1}, {titulo: "Apertura", desde: 2}, {titulo: "A. Evidencia", desde: 5}, {titulo: "B. Reglas", desde: 16}, {titulo: "Bloque puente", desde: 19}, {titulo: "Mesa Acceso", desde: 21}, {titulo: "Cierre y encuesta", desde: 32}]
+
+# Junta consultiva GLP-1 oral, 4 de diciembre de 2026: una presentación por bloque de la agenda (la abre la pantalla de sala)
+
+Junta_GLP1_oral_2026-12-04_m01:
+  titulo: "8:00 · Bienvenida, reglas y bloques 1 y 2"
+  autor: Carlos Builes
+  fecha: 2026-12-04
+  orden: 1
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Mesa Medical
+  descripcion: "12 diapositivas, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."
+
+Junta_GLP1_oral_2026-12-04_m02:
+  titulo: "9:20 · Roles profesionales"
+  autor: Carlos Builes
+  fecha: 2026-12-04
+  orden: 2
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Mesa Medical
+  descripcion: "6 diapositivas, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."
+
+Junta_GLP1_oral_2026-12-04_m03:
+  titulo: "9:50 · Bloques 3 y 4: selección de la intervención y resultados"
+  autor: Carlos Builes
+  fecha: 2026-12-04
+  orden: 3
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Mesa Medical
+  descripcion: "2 diapositivas, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."
+
+Junta_GLP1_oral_2026-12-04_m04:
+  titulo: "10:35 · Presentación de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-04
+  orden: 4
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Mesa Medical
+  descripcion: "29 diapositivas, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."
+
+Junta_GLP1_oral_2026-12-04_m05:
+  titulo: "11:00 · Bloque 5: discusión de la evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-04
+  orden: 5
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Mesa Medical
+  descripcion: "2 diapositivas, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."
+
+Junta_GLP1_oral_2026-12-04_m06:
+  titulo: "11:30 · Bloque 6 y votación de prioridades"
+  autor: Carlos Builes
+  fecha: 2026-12-04
+  orden: 6
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Mesa Medical
+  descripcion: "6 diapositivas, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."
+
+Junta_GLP1_oral_2026-12-04_m07:
+  titulo: "12:00 · Sesión conjunta de las dos mesas"
+  autor: Carlos Builes
+  fecha: 2026-12-04
+  orden: 7
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Sesión conjunta
+  descripcion: "5 diapositivas, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."
+
+Junta_GLP1_oral_2026-12-04_m08:
+  titulo: "12:45 · Formulario de cierre y encuesta de la mesa Medical"
+  autor: Carlos Builes
+  fecha: 2026-12-04
+  orden: 8
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Mesa Medical
+  descripcion: "2 diapositivas, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."
+
+Junta_GLP1_oral_2026-12-04_a01:
+  titulo: "13:45 · Apertura de la mesa y presentación de evidencia en diabetes tipo 2"
+  autor: Carlos Builes
+  fecha: 2026-12-04
+  orden: 9
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Mesa Acceso
+  descripcion: "14 diapositivas, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."
+
+Junta_GLP1_oral_2026-12-04_a02:
+  titulo: "13:55 · Diabetes tipo 2: preguntas 1 a 5 y votación"
+  autor: Carlos Builes
+  fecha: 2026-12-04
+  orden: 10
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Mesa Acceso
+  descripcion: "4 diapositivas, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."
+
+Junta_GLP1_oral_2026-12-04_a03:
+  titulo: "15:05 · Sobrepeso con comorbilidades: preguntas 6 a 8 y votación"
+  autor: Carlos Builes
+  fecha: 2026-12-04
+  orden: 11
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Mesa Acceso
+  descripcion: "2 diapositivas, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."
+
+Junta_GLP1_oral_2026-12-04_a04:
+  titulo: "15:40 · Roles profesionales"
+  autor: Carlos Builes
+  fecha: 2026-12-04
+  orden: 12
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Mesa Acceso
+  descripcion: "1 diapositiva, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."
+
+Junta_GLP1_oral_2026-12-04_a05:
+  titulo: "15:50 · Financiación y contratación: preguntas 9 y 10"
+  autor: Carlos Builes
+  fecha: 2026-12-04
+  orden: 13
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Mesa Acceso
+  descripcion: "1 diapositiva, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."
+
+Junta_GLP1_oral_2026-12-04_a06:
+  titulo: "16:30 · Votación de criterios"
+  autor: Carlos Builes
+  fecha: 2026-12-04
+  orden: 14
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Mesa Acceso
+  descripcion: "1 diapositiva, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."
+
+Junta_GLP1_oral_2026-12-04_a07:
+  titulo: "16:45 · Formulario de cierre y encuesta de la mesa Acceso"
+  autor: Carlos Builes
+  fecha: 2026-12-04
+  orden: 15
+  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Mesa Acceso
+  descripcion: "2 diapositivas, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."

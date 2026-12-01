@@ -335,6 +335,7 @@ def construir_una(fuente: Path, meta: dict, solo_nuevas: bool) -> dict:
         "descripcion": meta.get("descripcion", ""),
         "enlaces": meta.get("enlaces", []),
         "categoria": meta.get("categoria", "") or "",
+        "orden": meta.get("orden"),
         "archivo": fuente.name,
     }
 
@@ -611,7 +612,8 @@ def buscador_html(presentaciones: list[dict]) -> str:
 def construir_indice(presentaciones: list[dict], config: dict):
     def clave(p):
         f = p.get("fecha")
-        return (f.isoformat() if isinstance(f, date) else str(f or "")), p["titulo"]
+        # «orden» (opcional) ordena las de una misma fecha: 1 va primero
+        return (f.isoformat() if isinstance(f, date) else str(f or "")), -(p.get("orden") or 0), p["titulo"]
 
     presentaciones.sort(key=clave, reverse=True)
     sin_clasificar = config.get("sin_clasificar", "Sin clasificar")
