@@ -269,3 +269,264 @@ Junta_GLP1_oral_2026-12-04_a07:
   orden: 15
   categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Mesa Acceso
   descripcion: "2 diapositivas, en el orden en que se proyectan. Junta consultiva técnica y no promocional, Bogotá, 4 de diciembre de 2026. Versión 3, para aprobación del patrocinador."
+
+EOT_sesion_00_espera:
+  titulo: "Espera · 8:15"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 0
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026
+  descripcion: Sesión presencial del consenso de estándares de cuidado de la enfermedad ocular tiroidea en adultos en Colombia (ACE). Documento de trabajo del panel, confidencial.
+  secciones: [{titulo: "Inicio", desde: 1}]
+
+EOT_sesion_01_apertura:
+  titulo: "Apertura y método · 8:30"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 10
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026
+  descripcion: Sesión presencial del consenso de estándares de cuidado de la enfermedad ocular tiroidea en adultos en Colombia (ACE). Documento de trabajo del panel, confidencial.
+  secciones: [{titulo: "Inicio", desde: 1}, {titulo: "Agenda", desde: 2}, {titulo: "Reglas", desde: 3}, {titulo: "Método", desde: 4}, {titulo: "Cómo leer", desde: 5}, {titulo: "Ronda 1", desde: 6}, {titulo: "Cómo se vota", desde: 7}]
+
+EOT_sesion_01_V01:
+  titulo: "V01 · Reconocimiento y evaluación inicial · 9:00"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 20
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026
+  descripcion: Sesión presencial del consenso de estándares de cuidado de la enfermedad ocular tiroidea en adultos en Colombia (ACE). Documento de trabajo del panel, confidencial.
+  secciones: [{titulo: "Inicio", desde: 1}, {titulo: "P01", desde: 2}, {titulo: "P02", desde: 3}, {titulo: "P03", desde: 4}, {titulo: "P04", desde: 5}, {titulo: "P05", desde: 6}, {titulo: "Aprobación en bloque", desde: 7}, {titulo: "A votar", desde: 10}, {titulo: "Votación", desde: 27}, {titulo: "Anexo", desde: 29}]
+
+EOT_sesion_02_V02:
+  titulo: "V02 · Impacto y remisión · 10:35"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 30
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026
+  descripcion: Sesión presencial del consenso de estándares de cuidado de la enfermedad ocular tiroidea en adultos en Colombia (ACE). Documento de trabajo del panel, confidencial.
+  secciones: [{titulo: "Inicio", desde: 1}, {titulo: "P06", desde: 2}, {titulo: "P07", desde: 3}, {titulo: "Aprobación en bloque", desde: 4}, {titulo: "A votar", desde: 6}, {titulo: "Votación", desde: 9}, {titulo: "Anexo", desde: 11}]
+
+EOT_sesion_03_V03:
+  titulo: "V03 · Tratamiento · 11:00"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 40
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026
+  descripcion: Sesión presencial del consenso de estándares de cuidado de la enfermedad ocular tiroidea en adultos en Colombia (ACE). Documento de trabajo del panel, confidencial.
+  secciones: [{titulo: "Inicio", desde: 1}, {titulo: "P08", desde: 2}, {titulo: "P09", desde: 3}, {titulo: "P10", desde: 4}, {titulo: "P11", desde: 6}, {titulo: "Aprobación en bloque", desde: 7}, {titulo: "A votar", desde: 9}, {titulo: "Votación", desde: 21}, {titulo: "Anexo", desde: 23}]
+
+EOT_sesion_04_V04:
+  titulo: "V04 · Seguridad y secuelas · 13:25"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 50
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026
+  descripcion: Sesión presencial del consenso de estándares de cuidado de la enfermedad ocular tiroidea en adultos en Colombia (ACE). Documento de trabajo del panel, confidencial.
+  secciones: [{titulo: "Inicio", desde: 1}, {titulo: "P12", desde: 2}, {titulo: "P13", desde: 4}, {titulo: "Aprobación en bloque", desde: 5}, {titulo: "A votar", desde: 7}, {titulo: "Votación", desde: 13}, {titulo: "Anexo", desde: 15}]
+
+EOT_sesion_05_V05:
+  titulo: "V05 · Seguimiento, continuidad y educación · 14:10"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 60
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026
+  descripcion: Sesión presencial del consenso de estándares de cuidado de la enfermedad ocular tiroidea en adultos en Colombia (ACE). Documento de trabajo del panel, confidencial.
+  secciones: [{titulo: "Inicio", desde: 1}, {titulo: "P14", desde: 2}, {titulo: "P15", desde: 3}, {titulo: "P16", desde: 4}, {titulo: "Aprobación en bloque", desde: 5}, {titulo: "A votar", desde: 8}, {titulo: "Votación", desde: 9}, {titulo: "Anexo", desde: 11}]
+
+EOT_sesion_06_V06:
+  titulo: "V06 · Organización y calidad · 14:40"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 70
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026
+  descripcion: Sesión presencial del consenso de estándares de cuidado de la enfermedad ocular tiroidea en adultos en Colombia (ACE). Documento de trabajo del panel, confidencial.
+  secciones: [{titulo: "Inicio", desde: 1}, {titulo: "P17", desde: 2}, {titulo: "P18", desde: 3}, {titulo: "P19", desde: 4}, {titulo: "Aprobación en bloque", desde: 5}, {titulo: "A votar", desde: 7}, {titulo: "Votación", desde: 14}, {titulo: "Anexo", desde: 16}]
+
+EOT_sesion_08_parametros:
+  titulo: "Parámetros numéricos · 15:20"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 80
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026
+  descripcion: Sesión presencial del consenso de estándares de cuidado de la enfermedad ocular tiroidea en adultos en Colombia (ACE). Documento de trabajo del panel, confidencial.
+  secciones: [{titulo: "Inicio", desde: 1}, {titulo: "Sin dispersión", desde: 2}, {titulo: "A discutir", desde: 4}]
+
+EOT_sesion_09_cierre:
+  titulo: "Cierre · 15:45"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 90
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026
+  descripcion: Sesión presencial del consenso de estándares de cuidado de la enfermedad ocular tiroidea en adultos en Colombia (ACE). Documento de trabajo del panel, confidencial.
+  secciones: [{titulo: "Inicio", desde: 1}]
+
+EOT_ficha_P01:
+  titulo: "P01 · Reconocimiento temprano: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 1
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "9 diapositivas de soporte con la evidencia de P01 (15 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 6}, {titulo: "Afirmaciones del borrador", desde: 7}, {titulo: "Fuentes citadas", desde: 8}]
+
+EOT_ficha_P02:
+  titulo: "P02 · Evaluación inicial: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 2
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "11 diapositivas de soporte con la evidencia de P02 (30 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 7}, {titulo: "Afirmaciones del borrador", desde: 8}, {titulo: "Fuentes citadas", desde: 9}]
+
+EOT_ficha_P03:
+  titulo: "P03 · Amenaza visual: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 3
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "11 diapositivas de soporte con la evidencia de P03 (28 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 7}, {titulo: "Afirmaciones del borrador", desde: 8}, {titulo: "Fuentes citadas", desde: 9}]
+
+EOT_ficha_P04:
+  titulo: "P04 · Confirmación diagnóstica: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 4
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "12 diapositivas de soporte con la evidencia de P04 (32 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 7}, {titulo: "Afirmaciones del borrador", desde: 8}, {titulo: "Fuentes citadas", desde: 9}]
+
+EOT_ficha_P05:
+  titulo: "P05 · Caracterización clínica: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 5
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "12 diapositivas de soporte con la evidencia de P05 (39 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 7}, {titulo: "Afirmaciones del borrador", desde: 8}, {titulo: "Fuentes citadas", desde: 9}]
+
+EOT_ficha_P06:
+  titulo: "P06 · Impacto en la persona: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 6
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "12 diapositivas de soporte con la evidencia de P06 (43 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 6}, {titulo: "Afirmaciones del borrador", desde: 7}, {titulo: "Fuentes citadas", desde: 8}]
+
+EOT_ficha_P07:
+  titulo: "P07 · Remisión especializada: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 7
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "12 diapositivas de soporte con la evidencia de P07 (21 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 8}, {titulo: "Afirmaciones del borrador", desde: 9}, {titulo: "Fuentes citadas", desde: 10}]
+
+EOT_ficha_P08:
+  titulo: "P08 · Prevención y soporte: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 8
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "10 diapositivas de soporte con la evidencia de P08 (20 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 7}, {titulo: "Afirmaciones del borrador", desde: 8}, {titulo: "Fuentes citadas", desde: 9}]
+
+EOT_ficha_P09:
+  titulo: "P09 · Enfermedad leve: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 9
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "10 diapositivas de soporte con la evidencia de P09 (20 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 7}, {titulo: "Afirmaciones del borrador", desde: 8}, {titulo: "Fuentes citadas", desde: 9}]
+
+EOT_ficha_P10:
+  titulo: "P10 · Enfermedad moderada a severa: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 10
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "12 diapositivas de soporte con la evidencia de P10 (35 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 4}, {titulo: "Confiabilidad y Colombia", desde: 7}, {titulo: "Afirmaciones del borrador", desde: 8}, {titulo: "Fuentes citadas", desde: 9}]
+
+EOT_ficha_P11:
+  titulo: "P11 · Tratamiento de amenaza visual: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 11
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "12 diapositivas de soporte con la evidencia de P11 (27 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 4}, {titulo: "Confiabilidad y Colombia", desde: 8}, {titulo: "Afirmaciones del borrador", desde: 9}, {titulo: "Fuentes citadas", desde: 10}]
+
+EOT_ficha_P12:
+  titulo: "P12 · Seguridad terapéutica: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 12
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "11 diapositivas de soporte con la evidencia de P12 (25 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 7}, {titulo: "Afirmaciones del borrador", desde: 8}, {titulo: "Fuentes citadas", desde: 9}]
+
+EOT_ficha_P13:
+  titulo: "P13 · Secuelas y rehabilitación: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 13
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "10 diapositivas de soporte con la evidencia de P13 (28 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 6}, {titulo: "Afirmaciones del borrador", desde: 7}, {titulo: "Fuentes citadas", desde: 8}]
+
+EOT_ficha_P14:
+  titulo: "P14 · Seguimiento: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 14
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "13 diapositivas de soporte con la evidencia de P14 (31 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 4}, {titulo: "Confiabilidad y Colombia", desde: 8}, {titulo: "Afirmaciones del borrador", desde: 9}, {titulo: "Fuentes citadas", desde: 10}]
+
+EOT_ficha_P15:
+  titulo: "P15 · Continuidad: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 15
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "8 diapositivas de soporte con la evidencia de P15 (6 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 6}, {titulo: "Afirmaciones del borrador", desde: 7}, {titulo: "Fuentes citadas", desde: 8}]
+
+EOT_ficha_P16:
+  titulo: "P16 · Educación y decisiones: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 16
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "10 diapositivas de soporte con la evidencia de P16 (19 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 4}, {titulo: "Confiabilidad y Colombia", desde: 7}, {titulo: "Afirmaciones del borrador", desde: 8}, {titulo: "Fuentes citadas", desde: 9}]
+
+EOT_ficha_P17:
+  titulo: "P17 · Organización y acceso: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 17
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "10 diapositivas de soporte con la evidencia de P17 (24 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 6}, {titulo: "Afirmaciones del borrador", desde: 7}, {titulo: "Fuentes citadas", desde: 8}]
+
+EOT_ficha_P18:
+  titulo: "P18 · Calidad asistencial: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 18
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "9 diapositivas de soporte con la evidencia de P18 (15 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 6}, {titulo: "Afirmaciones del borrador", desde: 7}, {titulo: "Fuentes citadas", desde: 8}]
+
+EOT_ficha_P19:
+  titulo: "P19 · Equipo multidisciplinario: ficha de evidencia"
+  autor: Carlos Builes
+  fecha: 2026-12-05
+  orden: 19
+  categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
+  descripcion: "11 diapositivas de soporte con la evidencia de P19 (31 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
+  secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 7}, {titulo: "Afirmaciones del borrador", desde: 8}, {titulo: "Fuentes citadas", desde: 9}]
