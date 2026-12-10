@@ -538,3 +538,10 @@ EOT_ficha_P19:
   categoria: Festina Lente / ACE / Consenso EOT · 5 dic 2026 / Soporte · fichas de evidencia
   descripcion: "11 diapositivas de soporte con la evidencia de P19 (31 fuentes citadas): resultados, confiabilidad, aplicación en Colombia, borrador de afirmaciones y referencias. Para consultar si el panel lo pide; no son recomendaciones. Documento de trabajo, confidencial."
   secciones: [{titulo: "Ficha", desde: 1}, {titulo: "Pregunta y fuentes", desde: 2}, {titulo: "Resultados", desde: 3}, {titulo: "Confiabilidad y Colombia", desde: 7}, {titulo: "Afirmaciones del borrador", desde: 8}, {titulo: "Fuentes citadas", desde: 9}]
+
+Sitios_web_EOT_GCEOT_2026:
+  titulo: "Enfermedad ocular tiroidea: de la evidencia a la decisión"
+  autor: Carlos Builes
+  fecha: 2026-12-10
+  categoria: Industria farmacéutica / Amgen
+  descripcion: "Presentación del proyecto de los dos sitios web del Grupo Colombiano de Enfermedad Ocular Tiroidea (GCEOT), para profesionales de la salud y para pacientes: ruta de tratamiento, estándares de cuidado, publicaciones del grupo y directorio. Versión preliminar. Material educativo, no promocional."
