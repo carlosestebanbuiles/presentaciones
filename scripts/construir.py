@@ -683,7 +683,7 @@ def main():
     # Borrar carpetas del sitio cuya fuente ya no existe
     vivos = {p["slug"] for p in presentaciones}
     for carpeta in SITIO.iterdir():
-        if carpeta.is_dir() and carpeta.name not in vivos and carpeta.name not in ("c", "portadas"):
+        if carpeta.is_dir() and carpeta.name not in vivos and carpeta.name not in ("c", "portadas", "fuentes"):
             shutil.rmtree(carpeta)
             print(f"  - {carpeta.name}: fuente eliminada, carpeta borrada")
 
@@ -696,6 +696,7 @@ def main():
         )
     shutil.copy2(PLANTILLAS / "estilos.css", SITIO / "estilos.css")
     shutil.copy2(PLANTILLAS / "sw.js", SITIO / "sw.js")
+    shutil.copytree(PLANTILLAS / "fuentes", SITIO / "fuentes", dirs_exist_ok=True)
     if (RAIZ / "portadas").exists():
         shutil.copytree(RAIZ / "portadas", SITIO / "portadas", dirs_exist_ok=True)
     (SITIO / ".nojekyll").touch()

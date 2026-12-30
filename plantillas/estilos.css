@@ -1,12 +1,11 @@
 :root {
-  --fondo: #f6f7f9; --tarjeta: #fff; --texto: #1d2129; --suave: #5f6b7a; --borde: #e3e6ea;
-  --acento: #1e5eff; --acento-oscuro: #1446c7;
+  --fondo: #dfe3e6; --tarjeta: #eef0f2; --texto: #0b1626; --suave: #3a4a60; --borde: #c3cad1;
+  --acento: #22334d; --acento-oscuro: #0c1a30;
 }
-@media (prefers-color-scheme: dark) {
-  :root { --fondo: #0f1115; --tarjeta: #181b22; --texto: #e8eaee; --suave: #9aa3b0; --borde: #2a2f39; --acento: #4da3ff; --acento-oscuro: #2d86ea; }
-}
+@font-face { font-family: Alegreya; src: url(fuentes/alegreya-latin.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url(fuentes/alegreya-sans-latin.woff2) format("woff2"); font-display: swap; }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--fondo); color: var(--texto); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.5; }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 400 18px/1.5 "Alegreya Sans", system-ui, sans-serif; }
 a { color: var(--acento); }
 header.cabecera { padding: 40px 20px 20px; max-width: 1100px; margin: 0 auto; }
 header.cabecera h1 { margin: 0 0 6px; font-size: 2rem; letter-spacing: -.01em; }
@@ -113,3 +112,35 @@ footer { max-width: 1100px; margin: 0 auto; padding: 0 20px 40px; color: var(--s
 .tarjeta .acciones { flex-wrap: wrap; }
 .tarjeta .acciones button.boton { cursor: pointer; font: inherit; font-size: .95rem; }
 .tarjeta .acciones .boton.copiado { border-color: #2e9e5b; color: #2e9e5b; }
+
+/* ---- Aspecto de methodos ---- */
+h1, h2, h3, .portada-tipo .nombre-portada { font-family: Alegreya, Georgia, serif; font-weight: 400; }
+header.cabecera { max-width: none; padding: 0; color: #f3f6f9;
+  background: linear-gradient(transparent 68%, var(--fondo) 100%), radial-gradient(ellipse 50vw 260px at 106vw 330px, #d9dde1, transparent 72%), radial-gradient(ellipse 60vw 300px at 98vw 300px, #8c97a4, transparent 72%),
+              linear-gradient(#050b16 0, #0c1a30 45%, #22334d 66%, #8c97a4 86%, var(--fondo) 100%); }
+header.cabecera .dentro { max-width: 1100px; margin: 0 auto; padding: 56px 20px 150px; }
+header.cabecera h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 1.05; letter-spacing: -.015em; margin: 0 0 14px; }
+header.cabecera p { color: #dde5ec; font-size: 1.15rem; max-width: 34em; }
+header.cabecera .migas, header.cabecera .migas a { color: #dde5ec; font-size: 1rem; }
+header.cabecera .migas a { text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+.cabecera + main { margin-top: -46px; position: relative; }
+body > main:first-child { padding-top: 36px; }
+.buscador input { font: inherit; background-color: #eef0f2; border-color: #a9b2bc; min-height: 48px; }
+/* Las carpetas son renglones de un índice, no tarjetas */
+.rejilla.carpetas { display: block; border-top: 1px solid var(--borde); }
+.carpeta { flex-direction: row; align-items: baseline; background: none; border: 0; border-bottom: 1px solid var(--borde); border-radius: 0; padding: 18px 0; transition: none; }
+.carpeta:hover { transform: none; border-color: var(--borde); }
+.carpeta .portada { display: none !important; }
+.carpeta .texto { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 24px; width: 100%; padding: 0; }
+.carpeta h3 { font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.2; margin: 0; }
+.carpeta:hover h3, .carpeta:focus-visible h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+.carpeta .detalles { font-size: 1rem; }
+.tarjeta, .ficha .vista { border-radius: 6px; }
+.tarjeta h3 { font-size: 1.4rem; line-height: 1.2; }
+.boton { border-radius: 6px; }
+.ficha h1 { font-size: 2.3rem; line-height: 1.12; }
+.ficha h2, .subtitulo-seccion { font-size: 1.4rem; text-transform: none; letter-spacing: 0; color: var(--texto); }
+footer.pie { display: flex; justify-content: space-between; align-items: center; gap: 20px; font-size: 1rem; }
+a:focus-visible, button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.mth{display:inline-flex;align-items:center;min-height:32px;color:inherit;text-decoration:none}
+.mth:hover{color:#0b1626}
