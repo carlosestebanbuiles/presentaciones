@@ -285,10 +285,3 @@ Sitios_web_EOT_GCEOT_2026:
   categoria: Industria farmacéutica / Amgen
   descripcion: "Presentación del proyecto de los dos sitios web del Grupo Colombiano de Enfermedad Ocular Tiroidea (GCEOT), para profesionales de la salud y para pacientes: ruta de tratamiento, estándares de cuidado, publicaciones del grupo y directorio. Versión preliminar. Material educativo, no promocional."
 
-Junta_GLP1_oral_Resultados_Lilly_2026-12-14_v03:
-  titulo: "Entrega de resultados de las juntas consultivas GLP-1 oral: respuestas a las necesidades planteadas"
-  autor: Carlos Builes; evidencia, Alex Ramírez-Rincón
-  fecha: 2026-12-14
-  categoria: Festina Lente / ACE / Juntas consultivas / GLP-1 oral · 4 dic 2026 / Resultados
-  descripcion: "Resultados de las mesas Medical y Acceso organizados por los temas de las preguntas del patrocinador, con la fuente de cada dato (formulario previo, votación, discusión en sala, tablero). Junta consultiva técnica y no promocional de la Asociación Colombiana de Endocrinología, Diabetes y Metabolismo, Bogotá, 4 de diciembre de 2026. Versión 3, para el equipo de Eli Lilly Interamerica Inc."
-  secciones: [{titulo: "Inicio", desde: 1}, {titulo: "Fuentes y mensajes", desde: 3}, {titulo: "Medical", desde: 5}, {titulo: "Acceso", desde: 12}, {titulo: "Tableros y puente", desde: 17}, {titulo: "Lecturas y discusión", desde: 19}, {titulo: "Cierre", desde: 21}, {titulo: "Apéndice", desde: 22}]
