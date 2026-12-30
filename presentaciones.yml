@@ -4,8 +4,8 @@
 
 _sitio:
   titulo: Presentaciones
-  subtitulo: Clases y charlas de Endocrinología. Se pueden presentar desde el navegador o descargar en PDF.
-  pie: "Contacto: cbuiles@hptu.org.co"
+  subtitulo: Clases y charlas. Se pueden presentar desde el navegador o descargar en PDF.
+  pie: 'Contacto: <a href="mailto:hola@methodos.dev">hola@methodos.dev</a>'
   # Orden de las categorías en el índice (las no listadas van después, alfabéticamente)
   orden_categorias:
     - Académicas
